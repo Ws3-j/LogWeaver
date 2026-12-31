@@ -1,0 +1,16 @@
+# Core deep-learning stack
+torch>=2.0.0
+numpy>=1.23.0
+scipy>=1.7.0
+scikit-learn>=1.0.0
+
+# Log template parsing (Drain)
+drain3>=0.9.11
+
+# Baseline / auxiliary modules (HDBSCAN auto-labeling, legacy components)
+hdbscan>=0.8.29
+overrides>=6.0.0
+
+# Utilities
+tqdm>=4.64.0
+regex>=2022.1.18

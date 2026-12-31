@@ -1,0 +1,40 @@
+# Data and model artifacts
+dataset/
+checkpoints/
+outputs/
+logs/
+ROC/
+persistences/
+preprocessed/
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Archives / dumps
+*.tar.gz
+*.zip
+*.pkl
+*.pickle
+
+# Vector caches (large)
+*.vec
+
+# Notebook / IDE / OS
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
